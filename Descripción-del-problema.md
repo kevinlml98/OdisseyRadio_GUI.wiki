@@ -1,0 +1,3 @@
+Odyssey Radio es una aplicación de escritorio que sirve para reproducir y guardar canciones. El programa consume un dataset de canciones para que se puedan visualizar de manera que las propiedades de las canciones sean observables en una interfaz y se puedan reproducir fácilmente.
+
+La biblioteca carga 3 grupos de canciones (o páginas) para no acceder todos los datos que proveen las canciones inmediatamente, ya que esto puede generar un mal funcionamiento en la computadora. Sin embargo, existe la opción para cargar todas las canciones sin paginación, lo que muestra todas las canciones en la interfaz.
