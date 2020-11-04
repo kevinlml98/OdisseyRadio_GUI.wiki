@@ -1,1 +1,1 @@
-*diagrama*
+![](https://raw.githubusercontent.com/kevinlml98/OdisseyRadio_GUI/master/Diagrama%20de%20clases%20Odissey%20Radio.png)
